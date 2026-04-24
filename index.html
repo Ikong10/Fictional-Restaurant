@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jollof Palace - Authentic Nigerian Cuisine</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <style>
+      body {
+        font-size: 16px;
+      }
+
+      .navbar {
+        padding: 1rem 0;
+      }
+
+      .navbar-brand {
+        font-size: 1.5rem;
+        font-weight: bold;
+      }
+
+      .hero {
+        background-image: url("https://via.placeholder.com/1920x600?text=Nigerian+Feast");
+        background-size: cover;
+        background-position: center;
+        height: 50vh;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .hero .container {
+        background: rgba(0, 0, 0, 0.5);
+        padding: 2rem 1.5rem;
+        border-radius: 10px;
+        width: 90%;
+      }
+
+      .hero h1 {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        line-height: 1.2;
+      }
+
+      .hero p {
+        font-size: 1.1rem;
+        margin-bottom: 1.5rem;
+      }
+
+      .btn-lg {
+        padding: 0.75rem 1.5rem;
+        font-size: 1rem;
+      }
+
+      section {
+        padding: 3rem 1.5rem;
+      }
+
+      section h2 {
+        font-size: 2rem;
+        margin-bottom: 2rem;
+      }
+
+      .card {
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        border: none;
+        transition: transform 0.3s ease;
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+      }
+
+      .card-body {
+        padding: 1.5rem;
+      }
+
+      .card-title {
+        font-size: 1.2rem;
+        font-weight: 600;
+      }
+
+      .card-text {
+        font-size: 0.95rem;
+        line-height: 1.5;
+      }
+
+      #about .row {
+        gap: 2rem;
+      }
+
+      #about img {
+        margin-bottom: 1.5rem;
+      }
+
+      #about h2 {
+        font-size: 1.8rem;
+      }
+
+      #about p {
+        font-size: 0.95rem;
+        line-height: 1.6;
+        margin-bottom: 1rem;
+      }
+
+      .form-label {
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+      }
+
+      .form-control {
+        padding: 0.75rem;
+        border-radius: 5px;
+        border: 1px solid #ddd;
+      }
+
+      .form-control:focus {
+        border-color: #0d6efd;
+        box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+      }
+
+      footer {
+        padding: 2rem 1.5rem;
+        font-size: 0.9rem;
+      }
+
+      footer a {
+        transition: color 0.3s ease;
+      }
+
+      footer a:hover {
+        color: #ffc107 !important;
+      }
+
+      /* Responsive Design for Mobile */
+      @media (max-width: 768px) {
+        body {
+          font-size: 15px;
+        }
+
+        .navbar {
+          padding: 0.75rem 0;
+        }
+
+        .navbar-brand {
+          font-size: 1.3rem;
+        }
+
+        .hero {
+          height: 40vh;
+        }
+
+        .hero .container {
+          padding: 1.5rem 1rem;
+          width: 95%;
+        }
+
+        .hero h1 {
+          font-size: 1.8rem;
+          margin-bottom: 0.75rem;
+        }
+
+        .hero p {
+          font-size: 0.95rem;
+          margin-bottom: 1rem;
+        }
+
+        .btn-lg {
+          padding: 0.6rem 1.2rem;
+          font-size: 0.9rem;
+        }
+
+        section {
+          padding: 2rem 1rem;
+        }
+
+        section h2 {
+          font-size: 1.6rem;
+          margin-bottom: 1.5rem;
+        }
+
+        .card {
+          margin-bottom: 1.5rem;
+        }
+
+        .card-body {
+          padding: 1.2rem;
+        }
+
+        .card-title {
+          font-size: 1.1rem;
+        }
+
+        .card-text {
+          font-size: 0.9rem;
+        }
+
+        #about .row {
+          gap: 1rem;
+        }
+
+        #about img {
+          margin-bottom: 1rem;
+          width: 100%;
+        }
+
+        #about h2 {
+          font-size: 1.5rem;
+          margin-bottom: 1rem;
+        }
+
+        #about p {
+          font-size: 0.9rem;
+          margin-bottom: 0.8rem;
+        }
+
+        footer {
+          padding: 1.5rem 1rem;
+        }
+
+        footer .row {
+          text-align: center;
+        }
+
+        footer .col-md-6:first-child {
+          margin-bottom: 1rem;
+        }
+
+        footer .text-end {
+          text-align: center !important;
+        }
+      }
+
+      @media (max-width: 576px) {
+        .hero {
+          height: 35vh;
+          margin-top: 100px;
+        }
+
+        .hero h1 {
+          font-size: 1.5rem;
+        }
+
+        .hero p {
+          font-size: 0.85rem;
+        }
+
+        section h2 {
+          font-size: 1.4rem;
+        }
+
+        .btn-lg {
+          width: 100%;
+        }
+
+        #about h2 {
+          font-size: 1.3rem;
+        }
+
+        form button {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header Section -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand" href="#">Jollof Palace</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero d-flex align-items-center">
+      <div class="container text-center">
+        <h1 class="display-4">Welcome to Jollof Palace</h1>
+        <p class="lead">
+          Authentic Nigerian cuisine that brings the flavors of home
+        </p>
+        <a href="#menu" class="btn btn-primary btn-lg">View Our Menu</a>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-4 py-md-5">
+      <div class="container">
+        <h2 class="text-center mb-4 mb-md-5">Our Menu</h2>
+        <div class="row g-4">
+          <div class="col-md-4 mb-4">
+            <div class="card h-100">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRua3eft70UufB-ZuD8TQQInH8MeZjZ3la0vFaJ3Lr1j5B6Kx8zPGbYL73Jw_yJfSb5uJrE_ZqlZTAprwCpCY9JjWA23pKQaraKecRQ2iLS&s=10"
+                class="card-img-top"
+                alt="Jollof Rice"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Beef Jollof Rice</h5>
+                <p class="card-text">
+                  Fragrant rice cooked with tomatoes, peppers, onions, and a
+                  blend of spices. Served with grilled chicken or beef.
+                </p>
+                <p class="card-text fw-bold">₦3,500</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card h-100">
+              <img
+                src="data:image/jpeg;base64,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"
+                class="card-img-top"
+                alt="Egusi Soup"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Asuun Jollof Rice</h5>
+                <p class="card-text">
+                  Deliciously prepared jollof rice served with a rich and
+                  flavorful egusi soup made from melon seeds, spinach, and
+                  assorted meats. A true Nigerian delicacy.
+                </p>
+                <p class="card-text fw-bold">₦4,200</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card h-100">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPloAefglNNCpH27LXrcsT-zSo4je-e8fd5g&s"
+                class="card-img-top"
+                alt="Suya"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Seafood Jollof Rice</h5>
+                <p class="card-text">
+                  A special twist on the classic jollof rice, featuring a medley
+                  of fresh seafood such as shrimp, fish, and calamari, cooked in
+                  our signature tomato sauce with aromatic spices. A coastal
+                  delight!
+                </p>
+                <p class="card-text fw-bold">₦2,800</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-5 bg-light">
+      <div class="container">
+        <div class="row align-items-center flex-column d-md-row g-4">
+          <div class="col-12 col-md-6">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShHYSG72Gt_GIY9tT5dNFf5UFYL71zyZ35oA&s"
+              class="img-fluid rounded"
+              alt="Restaurant Interior"
+            />
+          </div>
+          <div class="col-12 col-md-6">
+            <h2>About Us</h2>
+            <p>
+              Jollof Palace has been bringing the authentic flavors of Nigeria
+              to our community since 2015. Our passion for traditional Nigerian
+              cuisine and commitment to using fresh, locally-sourced ingredients
+              has made us the go-to spot for genuine African dining. We prepare
+              each dish with the same love and care as our grandmothers did.
+            </p>
+            <p>
+              Whether you're craving the comfort of home-cooked Nigerian food,
+              introducing friends to our rich culinary heritage, or celebrating
+              special occasions with family, our vibrant atmosphere and friendly
+              service will make you feel like part of the family.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-5">Contact Us</h2>
+        <div class="row justify-content-center">
+          <div class="col-md-8">
+            <form>
+              <div class="mb-3">
+                <label for="name" class="form-label">Full Name</label>
+                <input type="text" class="form-control" id="name" required />
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email Address</label>
+                <input type="email" class="form-control" id="email" required />
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea
+                  class="form-control"
+                  id="message"
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6">
+            <p>&copy; 2026 Jollof Palace. All rights reserved.</p>
+          </div>
+          <div class="col-md-6 text-end">
+            <a href="#" class="text-white me-3"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="#" class="text-white me-3"
+              ><i class="fab fa-twitter"></i
+            ></a>
+            <a href="#" class="text-white me-3"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="#" class="text-white"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
